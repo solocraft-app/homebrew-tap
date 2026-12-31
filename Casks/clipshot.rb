@@ -1,6 +1,6 @@
 cask "clipshot" do
-  version "1.0.0"
-  sha256 "9fb74c5160bc875abcb79f4e2cc0efae082ee0aceb37e0443d1f94e60d3b20aa"
+  version "1.1.0"
+  sha256 "d8ea7e76daa52de99ce1c51fcf20d00b53e999d39e57eafe301ec28caf89d195"
 
   url "https://github.com/addozhang/ClipShot/releases/download/v#{version}/ClipShot-#{version}.dmg"
   name "ClipShot"
